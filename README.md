@@ -128,6 +128,8 @@ Français, English, Español, Deutsch, Italiano.
 
 ## Notes de version
 
+**2.13.2** : écran noir au démarrage réparé. Depuis la 2.13.1 : **Réglages** › **Application** › **Mettre à jour**.
+
 **2.13.1** : recherche d’appareil réparée sur Mac.
 
 ---
