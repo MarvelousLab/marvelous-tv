@@ -1,44 +1,47 @@
 # Marvelous TV
 
-Composez l’accueil de votre salon : thèmes, images, écran de veille, lumières et appareils.
-Pour les projecteurs et téléviseurs **Google TV** et **Android TV**. Gratuit.
+Composez l’accueil de votre salon : thèmes, images, veille, lumières et appareils.
+
+Gratuit, pour les projecteurs et téléviseurs **Google TV** et **Android TV**.
 
 **Comment faire** : [Mac](#installer-sur-mac) · [Windows](#installer-sur-windows) · [Débogage et connexion](#connecter-votre-projecteur-ou-téléviseur) · [Thèmes](#choisir-un-thème) · [Revenir comme avant](#revenir-comme-avant)
 
 ## Fonctions
 
 **Appareils**
-- Trouve seul les projecteurs et téléviseurs du réseau, en Wi-Fi ou par câble.
-- Diagnostic : « Pourquoi introuvable ? ».
+- Trouve seul les projecteurs et téléviseurs du réseau.
+- Aide « Pourquoi introuvable ? ».
 - Installe seul les outils manquants.
-- Reconnexion automatique à l’écran et aux lampes.
+- Se reconnecte seul à l’écran et aux lampes.
+- Gère le Bluetooth de l’écran.
 
 **Accueil**
-- 30 thèmes classés par ambiance, avec leurs couleurs.
-- L’écran se met à jour tout seul à chaque choix.
-- 16 styles de boutons avec les vrais logos, ou les noms.
-- Votre accueil tel quel sur le projecteur.
-- 10 mises en page, plus de 25 palettes, dont une tirée de vos images.
-- Plus de 60 images par catégories, et les vôtres.
+- 30 thèmes classés par ambiance.
+- 16 styles de boutons, avec les vrais logos.
+- 16 mises en page et plus de 25 palettes, dont une tirée de vos images.
+- Plus de 60 images, et les vôtres.
+- Choix des applications, de l’heure et de la date.
 
-**Écran de veille**
+**Veille**
 - Jusqu’à 30 images.
-- Fondu, zoom, recul, glissé, montée ou au hasard.
+- Fondu, zoom, recul, glissé, montée ou hasard.
 - Heure et météo de votre ville.
-- Mis à jour sur l’écran à chaque réglage.
 
 **Applications**
-- Activer, désactiver ou désinstaller les applications de l’écran.
-- VLC, Kodi, Plex, Jellyfin, Stremio, Prime Video, Disney+, Apple TV, Twitch, Pluto TV.
-- Installation d’un fichier APK ou d’un lien, blocage de pubs, nouvel accueil.
+- Activer, désactiver ou désinstaller.
+- VLC, Kodi, Plex, Jellyfin, Stremio, Prime Video, Disney+ et d’autres.
+- SmartTube, fichier APK ou lien.
+- Blocage de pubs et nouvel accueil.
 
 **Lumières**
 - Govee, WiZ, Yeelight et Philips Hue.
+- Ambiances : journée, détente, cinéma, éteint.
 
-**Application**
-- Réglages enregistrés seuls.
-- Plein écran, mise à jour d’un appui.
-- Remise à zéro de l’écran, désinstallation de Marvelous TV.
+**Réglages**
+- Enregistrés seuls.
+- Clair, sombre ou plein écran.
+- Mise à jour d’un appui.
+- Retour à l’écran d’avant.
 
 ## Télécharger
 
@@ -99,11 +102,25 @@ Appuyez sur **Mettre à jour** dans l’application. Rien à retélécharger.
 
 ## En images
 
-![Accueil](images/accueil.png)
-![Thèmes](images/themes.png)
-![Appareils](images/appareils.png)
-![Écran de veille](images/veille.png)
-![Lumières](images/lumieres.png)
+**Accueil**
+
+![L’accueil composé dans Marvelous TV](images/accueil.png)
+
+**Thèmes**
+
+![Les 30 thèmes](images/themes.png)
+
+**Appareils**
+
+![La connexion et les appareils](images/appareils.png)
+
+**Veille**
+
+![Les images de veille](images/veille.png)
+
+**Lumières**
+
+![Les lampes et les ambiances](images/lumieres.png)
 
 ## Langues
 
@@ -111,6 +128,10 @@ Français, English, Español, Deutsch, Italiano.
 
 ## Notes de version
 
-**2.13.1** : recherche d'appareil réparée sur Mac.
+**2.13.1** : recherche d’appareil réparée sur Mac.
 
-Photos : Unsplash. Samsung, LG et Apple TV ne sont pas compatibles. Application indépendante, sans lien avec les marques citées.
+---
+
+Photos : Unsplash. Les téléviseurs Samsung et LG et les boîtiers Apple TV ne sont pas compatibles.
+
+Application indépendante, sans lien avec les marques citées.
